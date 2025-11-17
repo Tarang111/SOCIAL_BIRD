@@ -4,13 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "postinstall":"prisma generate"
+    "build": "prisma generate && next build",
+    "start": "next start"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.34.5",
     "@prisma/client": "^6.19.0",
+    "prisma": "^6.19.0",
     "@radix-ui/react-dialog": "^1.1.15",
     "@radix-ui/react-label": "^2.1.8",
     "@radix-ui/react-popover": "^1.1.15",
